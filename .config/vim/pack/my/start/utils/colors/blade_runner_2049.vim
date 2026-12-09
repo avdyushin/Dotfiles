@@ -31,7 +31,7 @@ highlight Whitespace   guifg=#406060 ctermfg=23
 highlight EndOfBuffer  guifg=#406060 ctermfg=23
 highlight Directory    guifg=#4DFFBD ctermfg=48
 highlight Title        guifg=#00FFB7 ctermfg=48
-highlight Error        guifg=#001F1F guibg=#FF6E6E ctermfg=234 ctermbg=203
+highlight Error        guifg=#FF6E6E guibg=NONE gui=undercurl ctermfg=234 ctermbg=NONE cterm=undercurl
 highlight ErrorMsg     guifg=#05F283 guibg=#062A40 ctermfg=48 ctermbg=23
 highlight WarningMsg   guifg=#e6e373 ctermfg=186
 highlight Todo         guifg=#001F1F guibg=#FFD700 ctermfg=234 ctermbg=220
@@ -56,10 +56,14 @@ highlight Define       guifg=#406060 ctermfg=23
 highlight Special      guifg=#00CC99 ctermfg=42
 highlight SpecialChar  guifg=#00CC99 ctermfg=42
 highlight Underlined   guifg=#4DFFBD gui=underline ctermfg=48 cterm=underline
-highlight Label        guifg=#FFE5B4 ctermfg=223
+" highlight Label        guifg=#FFE5B4 ctermfg=223
+highlight Label        guifg=#1AFFA3 gui=bold ctermfg=48 cterm=bold
+highlight Quote        guifg=#1AFFA3 gui=bold ctermfg=48 cterm=bold
 highlight Tag          guifg=#00CC99 ctermfg=42
 highlight Delimiter    guifg=#00CC99 ctermfg=42
 highlight Todo         guifg=#001F1F guibg=#FFD700 ctermfg=234 ctermbg=220
+
+highlight jsonString   guifg=#FFDAB9 guibg=NONE ctermfg=223 ctermbg=NONE
 
 " Rust module paths such as std::cmp use the theme's foreground
 highlight rustModPath    guifg=#FFE5B4 ctermfg=223
